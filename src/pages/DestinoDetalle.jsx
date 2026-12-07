@@ -4,7 +4,6 @@ import { useQuery } from "@apollo/client/react";
 import Spinner from "../components/Spinner";
 import BotonLink from "../components/BotonLink";
 import ErrorCarga from "../components/ErrorCarga";
-import Carrusel from "../components/Carrusel";
 import VueloCard from "../components/VueloCard";
 import HotelCard from "../components/HotelCard";
 
@@ -64,10 +63,13 @@ function DestinoDetalle() {
             {!loading && !error && destino && (
                 <div className="mx-auto w-full max-w-5xl px-6">
                     <h1>Viaja a {destino.ciudad}, {destino.pais}</h1>
-                    <Carrusel
-                        imagenes={destino.imgCarrusel}
-                        alt={`Hotel en ${destino.ciudad}`}
-                    />
+                    <div className="mx-auto h-64 w-full overflow-hidden rounded-lg border-2 border-gray-800">
+                        <img
+                            src={destino.img}
+                            alt={`Imagen de ${destino.ciudad}, ${destino.pais}`}
+                            className="h-full w-full object-cover"
+                        />
+                    </div>
                     <div className="flex flex-col text-start my-6 gap-4">
                         <div>
                             <h2>Opciones de viaje</h2>

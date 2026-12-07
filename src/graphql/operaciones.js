@@ -5,7 +5,7 @@ export const OBTENER_DESTINO = gql`
     destino(id: $id, simularError: $simularError) {
       id
       ciudad
-      imgCarrusel
+      img
       pais
       actividades
       vuelos
