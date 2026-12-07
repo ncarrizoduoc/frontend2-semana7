@@ -16,7 +16,7 @@ function HotelCard({ hotel }) {
                         <p className="text-sm text-gray-600 flex items-center">
                             Disponibilidad de reservas: {disponibilidad}
                         </p>
-                        <div className="text-gray-900 font-bold text-xl mb-2">{nombre}</div>
+                        <p className="text-gray-900 font-bold text-xl mb-2">{nombre}</p>
                         <p className="text-gray-700 text-base">{descripcion}</p>
                         
                     </div>

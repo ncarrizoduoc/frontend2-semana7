@@ -9,7 +9,7 @@ function Inicio() {
             <header className="mt-4 mb-12">
                 <div className="mx-auto mb-4 flex max-w-6xl flex-col items-center justify-center gap-6 px-4 md:flex-row">
                     <div className="w-full text-left md:mr-3">
-                        <h1>Bienvenido a ChileViajes</h1>
+                        <h1 cy-data="inicio-titulo">Bienvenido a ChileViajes</h1>
                         <p>¡La aerolínea más grande de Chile!</p>
                     </div>
                     <article className="grid w-full max-w-[540px] overflow-hidden rounded border-2 border-gray-200 bg-white shadow-sm md:grid-cols-[1fr_2fr]">
